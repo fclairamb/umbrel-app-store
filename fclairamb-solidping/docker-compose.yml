@@ -1,0 +1,24 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      # <app-id>_<service>_1
+      APP_HOST: fclairamb-solidping_server_1
+      APP_PORT: 4000
+      # SolidPing has its own login. Its status pages, heartbeat URLs, API and
+      # private agents must stay reachable without an Umbrel session.
+      PROXY_AUTH_ADD: "false"
+
+  server:
+    image: ghcr.io/fclairamb/solidping:0.66.0@sha256:909d65acb8faad19784fed1ea81eade8123843ebf4bb4a006fde75f81e0312c5
+    restart: on-failure
+    user: "1000:1000"
+    stop_grace_period: 1m
+    environment:
+      SP_BASE_URL: http://${DEVICE_DOMAIN_NAME}:${APP_PROXY_PORT}
+      SP_AUTH_JWT_SECRET: ${APP_SEED}
+      # First password of admin@solidping.io, shown by Umbrel (deterministicPassword).
+      SP_ADMIN_PASSWORD: ${APP_PASSWORD}
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
