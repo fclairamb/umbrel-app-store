@@ -2,7 +2,7 @@ manifestVersion: 1
 id: fclairamb-solidping
 category: networking
 name: SolidPing
-version: "0.66.0"
+version: "0.69.2"
 tagline: Uptime monitoring, alerting and status pages
 icon: https://raw.githubusercontent.com/fclairamb/solidping/v0.66.0/deploy/casaos/solidping/icon.svg
 description: >-

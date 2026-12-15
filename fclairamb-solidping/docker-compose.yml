@@ -11,7 +11,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ghcr.io/fclairamb/solidping:0.66.0@sha256:909d65acb8faad19784fed1ea81eade8123843ebf4bb4a006fde75f81e0312c5
+    image: ghcr.io/fclairamb/solidping:0.69.2@sha256:f868e488c43c8572c69e5616a79fbb4d3789fdf6a43b782d3e40fed22e6bb88a
     restart: on-failure
     user: "1000:1000"
     stop_grace_period: 1m
