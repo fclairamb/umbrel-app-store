@@ -1,4 +1,4 @@
-# fclairamb's Umbrel community app store
+# SolidPing Umbrel community app store
 
 An [Umbrel community app store](https://github.com/getumbrel/umbrel-community-app-store) that carries [SolidPing](https://github.com/solidping/solidping), an open source uptime monitor with status pages, incidents and on-call.
 
@@ -14,9 +14,9 @@ Umbrel shows the first login (`admin@solidping.io` and a password generated for 
 
 | App | Version | Port |
 |---|---|---|
-| [SolidPing](fclairamb-solidping/) | 0.69.2 | 4747 |
+| [SolidPing](solidping/) | 0.73.0 | 4747 |
 
-The app runs the published `ghcr.io/fclairamb/solidping` image (amd64, arm64), pinned by digest. Its data (SQLite database and uploads) lives in the app's `data` folder.
+The app runs the published `ghcr.io/solidping/solidping` image (amd64, arm64), pinned by digest. Its data (SQLite database and uploads) lives in the app's `data` folder.
 
 ## Support
 
