@@ -4,7 +4,7 @@ category: networking
 name: SolidPing
 version: "0.69.2"
 tagline: Uptime monitoring, alerting and status pages
-icon: https://raw.githubusercontent.com/fclairamb/solidping/v0.66.0/deploy/casaos/solidping/icon.svg
+icon: https://raw.githubusercontent.com/solidping/solidping/v0.66.0/deploy/casaos/solidping/icon.svg
 description: >-
   SolidPing watches your websites, servers and services and tells you when something breaks.
 
@@ -31,16 +31,16 @@ releaseNotes: ""
 developer: Florent Clairambault
 website: https://solidping.io
 dependencies: []
-repo: https://github.com/fclairamb/solidping
-support: https://github.com/fclairamb/solidping/issues
+repo: https://github.com/solidping/solidping
+support: https://github.com/solidping/solidping/issues
 port: 4747
 gallery:
-  - https://raw.githubusercontent.com/fclairamb/solidping/v0.66.0/deploy/casaos/solidping/screenshot-1.png
-  - https://raw.githubusercontent.com/fclairamb/solidping/v0.66.0/deploy/casaos/solidping/screenshot-2.png
-  - https://raw.githubusercontent.com/fclairamb/solidping/v0.66.0/deploy/casaos/solidping/screenshot-3.png
+  - https://raw.githubusercontent.com/solidping/solidping/v0.66.0/deploy/casaos/solidping/screenshot-1.png
+  - https://raw.githubusercontent.com/solidping/solidping/v0.66.0/deploy/casaos/solidping/screenshot-2.png
+  - https://raw.githubusercontent.com/solidping/solidping/v0.66.0/deploy/casaos/solidping/screenshot-3.png
 path: ""
 defaultUsername: "admin@solidping.io"
 defaultPassword: ""
 deterministicPassword: true
 submitter: Florent Clairambault
-submission: https://github.com/fclairamb/solidping
+submission: https://github.com/solidping/solidping
