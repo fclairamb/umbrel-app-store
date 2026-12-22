@@ -4,14 +4,14 @@ services:
   app_proxy:
     environment:
       # <app-id>_<service>_1
-      APP_HOST: fclairamb-solidping_server_1
+      APP_HOST: solidping_server_1
       APP_PORT: 4000
       # SolidPing has its own login. Its status pages, heartbeat URLs, API and
       # private agents must stay reachable without an Umbrel session.
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ghcr.io/fclairamb/solidping:0.69.2@sha256:f868e488c43c8572c69e5616a79fbb4d3789fdf6a43b782d3e40fed22e6bb88a
+    image: ghcr.io/solidping/solidping:0.73.0@sha256:42055455ab4d0d5e66a885c18ed4f508697c6bde9e5636856a583d4c39016481
     restart: on-failure
     user: "1000:1000"
     stop_grace_period: 1m

@@ -7,8 +7,8 @@ The app request that asks Umbrel to package it in the official store is
 
 ## Layout
 
-- `umbrel-app-store.yml`: store id `fclairamb`. Every app id starts with `fclairamb-`.
-- `fclairamb-solidping/`: `umbrel-app.yml` (manifest) and `docker-compose.yml`.
+- `umbrel-app-store.yml`: store id `solidping`. Every app id starts with `solidping`.
+- `solidping/`: `umbrel-app.yml` (manifest) and `docker-compose.yml`.
 - `scripts/check.sh`: run by CI. Ids, manifest version against the image tag, image present for amd64 and arm64.
 - Renovate bumps the image tag and digest, the manifest `version` and the README table, and merges on green.
 
@@ -27,7 +27,7 @@ Packaging rules: the `umbrel-package-app` and `umbrel-test-app` skills in `.agen
 
 Umbrel adds a store by its GitHub URL (default branch), so a change is tested once it is on `main`,
 or by copying the app folder into the store's clone inside the test machine
-(`/home/umbrel/umbrel/app-stores/fclairamb-umbrel-app-store-github-*/`).
+(`/home/umbrel/umbrel/app-stores/solidping-umbrel-app-store-github-*/`).
 
 ```bash
 docker run -d --name umbrelos-test --privileged --network host --volume umbrelos-test:/data \
@@ -35,10 +35,10 @@ docker run -d --name umbrelos-test --privileged --network host --volume umbrelos
 docker exec -it umbrelos-test bash
 umbreld client user.register.mutate --name tester --password '<throwaway>'
 umbreld client appStore.addRepository.mutate --url https://github.com/solidping/umbrel-app-store
-umbreld client apps.install.mutate --appId fclairamb-solidping
-umbreld client apps.state.query --appId fclairamb-solidping      # wait for "ready"
+umbreld client apps.install.mutate --appId solidping
+umbreld client apps.state.query --appId solidping      # wait for "ready"
 umbreld client apps.list.query                                   # defaultUsername, defaultPassword
-umbreld client apps.restart.mutate --appId fclairamb-solidping
+umbreld client apps.restart.mutate --appId solidping
 curl -s http://localhost:4747/api/mgmt/version                   # through Umbrel's app port, also over https
 docker rm -f umbrelos-test && docker volume rm umbrelos-test
 ```

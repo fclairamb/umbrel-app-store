@@ -9,7 +9,7 @@ for manifest in */umbrel-app.yml; do
   id=$(sed -n 's/^id: *//p' "$manifest")
   version=$(sed -n 's/^version: *"\(.*\)"/\1/p' "$manifest")
   image=$(sed -n 's/^ *image: *//p' "$app/docker-compose.yml")
-  [[ $id == "$app" && $id == "$store"-* ]] || { echo "$app: id '$id' must be the folder name and start with '$store-'"; exit 1; }
+  [[ $id == "$app" && ( $id == "$store" || $id == "$store"-* ) ]] || { echo "$app: id '$id' must be the folder name and be '$store' or start with '$store-'"; exit 1; }
   [[ $image == *":$version@sha256:"* ]] || { echo "$app: version $version is not the pinned image tag ($image)"; exit 1; }
   grep -q "APP_HOST: ${id}_" "$app/docker-compose.yml" || { echo "$app: APP_HOST must start with ${id}_"; exit 1; }
   platforms=$(docker buildx imagetools inspect "$image" | grep Platform)

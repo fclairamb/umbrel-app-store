@@ -5,18 +5,18 @@
     {
       "customType": "regex",
       "description": "The manifest version and the README follow the SolidPing image tag of docker-compose.yml",
-      "managerFilePatterns": ["/^fclairamb-solidping/umbrel-app\\.yml$/", "/^README\\.md$/"],
+      "managerFilePatterns": ["/^solidping/umbrel-app\\.yml$/", "/^README\\.md$/"],
       "matchStrings": [
         "\\nversion: \"(?<currentValue>\\d+\\.\\d+\\.\\d+)\"",
-        "\\| \\[SolidPing\\]\\(fclairamb-solidping/\\) \\| (?<currentValue>\\d+\\.\\d+\\.\\d+) \\|"
+        "\\| \\[SolidPing\\]\\(solidping/\\) \\| (?<currentValue>\\d+\\.\\d+\\.\\d+) \\|"
       ],
-      "depNameTemplate": "ghcr.io/fclairamb/solidping",
+      "depNameTemplate": "ghcr.io/solidping/solidping",
       "datasourceTemplate": "docker"
     }
   ],
   "packageRules": [
     {
-      "matchDepNames": ["ghcr.io/fclairamb/solidping"],
+      "matchDepNames": ["ghcr.io/solidping/solidping"],
       "groupName": "solidping",
       "automerge": true
     }
