@@ -1,4 +1,4 @@
-# fclairamb/umbrel-app-store
+# solidping/umbrel-app-store
 
 Umbrel community app store that carries SolidPing. Created on 2026-12-09, after Umbrel paused new app
 submissions and closed [getumbrel/umbrel-apps#6139](https://github.com/getumbrel/umbrel-apps/pull/6139).
@@ -34,7 +34,7 @@ docker run -d --name umbrelos-test --privileged --network host --volume umbrelos
   ghcr.io/getumbrel/umbrelos:2.0.2 /sbin/init          # OrbStack; image is about 5 GB
 docker exec -it umbrelos-test bash
 umbreld client user.register.mutate --name tester --password '<throwaway>'
-umbreld client appStore.addRepository.mutate --url https://github.com/fclairamb/umbrel-app-store
+umbreld client appStore.addRepository.mutate --url https://github.com/solidping/umbrel-app-store
 umbreld client apps.install.mutate --appId fclairamb-solidping
 umbreld client apps.state.query --appId fclairamb-solidping      # wait for "ready"
 umbreld client apps.list.query                                   # defaultUsername, defaultPassword
