@@ -2,7 +2,7 @@ manifestVersion: 1
 id: solidping
 category: networking
 name: SolidPing
-version: "0.73.0"
+version: "0.78.0"
 tagline: Uptime monitoring, alerting and status pages
 icon: https://raw.githubusercontent.com/solidping/solidping/v0.66.0/deploy/casaos/solidping/icon.svg
 description: >-

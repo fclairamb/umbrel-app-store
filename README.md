@@ -14,7 +14,7 @@ Umbrel shows the first login (`admin@solidping.io` and a password generated for 
 
 | App | Version | Port |
 |---|---|---|
-| [SolidPing](solidping/) | 0.73.0 | 4747 |
+| [SolidPing](solidping/) | 0.78.0 | 4747 |
 
 The app runs the published `ghcr.io/solidping/solidping` image (amd64, arm64), pinned by digest. Its data (SQLite database and uploads) lives in the app's `data` folder.
 
